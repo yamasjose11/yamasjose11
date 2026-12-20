@@ -12,8 +12,8 @@ $ agent status
 building    Platform sync
 shipping    Operations modules
 next        Unified data platform
-countdown   System cutover in 51 days
-refreshed   2026-12-19 15:54 UTC
+countdown   System cutover in 50 days
+refreshed   2026-12-20 16:10 UTC
 ```
 <!--NOW:END-->
 
